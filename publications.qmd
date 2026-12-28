@@ -14,6 +14,10 @@ Full record: [Google Scholar](https://scholar.google.com/citations?user=WFf1FOoA
 :::
 
 :::: entries
+**Knobel, P.**, Alaasam, V. J., Midya, V., Federman, A., Kloog, I., & Yitshak Sade, M. (2026). PD17-06: Bird Biodiversity, Frailty, and Mortality in an Urban Population. *Environmental Epidemiology, 10*(2S). <https://doi.org/10.1097/01.ee9.0001295100.19926.b1>
+
+Krasnov, H., Hung, W., **Knobel, P.**, Kloog, I., Co, F., Thompson, H., Colicino, E., Teitelbaum, S., Just, A., & Yitshak Sade, M. (2026). PD10-09: Urban environmental exposures, frailty and mental illness among World Trade Center Health Program general responders. *Environmental Epidemiology, 10*(2S). <https://doi.org/10.1097/01.ee9.0001294872.27079.db>
+
 Krasnov, H., Hung, W., **Knobel, P.**, Kloog, I., Ko, F., Thompson, H., Colicino, E., Teitelbaum, S. L., Just, A. C., & Yitshak-Sade, M. (2026). Urban exposures, frailty, and mental illness in World Trade Center Health Program responders. *Nature Communications, 17*, 9449.
 
 Krasnov, H., **Knobel, P.**, Hsu, H.-H. L., Teitelbaum, S. L., McLaughlin, M. A., Just, A. C., Kloog, I., & Yitshak-Sade, M. (2026). The association between long-term exposure to PM~2.5~ constituents and diabetes incidence and blood glucose levels among World Trade Center Health Program general responders. *American Journal of Epidemiology, 195*(2), 497–504.
